@@ -1,0 +1,38 @@
+body {
+    background-color:peachpuff ;
+
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+h1 {
+    font-family: 'Times New Roman', Times, serif;
+    color: gray;
+}
+h2 {
+     font-family: 'Times New Roman', Times, serif;
+}
+nav ul li {
+   display: inline;
+   margin-left: 5px;
+   margin-right: 5px;
+}
+nav ul {
+    background-color: sandybrown;
+    border-radius: 25px;
+    border-style: solid;
+    border-color: antiquewhite;
+    padding: 10px;
+}
+nav ul li a {
+    color: olivedrab;
+    text-decoration: none;
+}
+
+
+table, td, th {
+    border: 3px solid white;
+    border-collapse: collapse;
+
+}
+td, th {
+background-color: coral;
+}
